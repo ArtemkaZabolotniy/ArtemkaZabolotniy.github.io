@@ -14,7 +14,7 @@ a{color:inherit;text-decoration:none;}
 
 .page{display:flex;min-height:100vh;}
 .header{
-  width:220px;flex-shrink:0;
+  width:260px;flex-shrink:0;
   background:var(--dark);color:#fff;
   display:flex;flex-direction:column;gap:32px;
   padding:32px 20px;
@@ -23,9 +23,10 @@ a{color:inherit;text-decoration:none;}
 .header__logo{font-size:24px;font-weight:900;line-height:1.3;display:flex;flex-direction:column;align-items:flex-start;gap:10px;}
 .header__logo-img{height:72px;width:72px;border-radius:50%;object-fit:cover;}
 .header__hours{font-size:16px;color:#ddd;}
+.header__hours span,.hero__inner h1{white-space:nowrap;}
 .header__phone{
-  font-size:24px;font-weight:900;color:#fff;
-  background:var(--red);padding:14px;border-radius:6px;
+  font-size:20px;font-weight:900;color:#fff;white-space:nowrap;
+  background:var(--red);padding:14px 10px;justify-content:center;border-radius:6px;
   min-height:48px;display:flex;align-items:center;
 }
 .header__phone:hover,.header__phone:focus{background:#a92323;}
@@ -35,8 +36,8 @@ a{color:inherit;text-decoration:none;}
 .hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;background:#000;color:#fff;padding-bottom:48px;}
 .hero__img{display:block;width:100%;height:auto;max-height:80vh;object-fit:contain;margin-bottom:32px;}
 
-.hero__inner{position:relative;z-index:2;max-width:700px;padding:0 24px;}
-.hero__inner h1{font-size:42px;font-weight:900;margin-bottom:18px;}
+.hero__inner{position:relative;z-index:2;max-width:900px;padding:0 24px;}
+.hero__inner h1{font-size:clamp(18px,5.6vw,42px);font-weight:900;margin-bottom:18px;}
 .hero__inner p{font-size:20px;margin-bottom:28px;}
 
 .section-title{font-size:34px;font-weight:900;text-align:center;margin:56px 0 32px;}
@@ -67,21 +68,20 @@ a{color:inherit;text-decoration:none;}
   .services__grid{grid-template-columns:1fr;}
   .btn{display:block;text-align:center;padding:14px 16px;font-size:18px;}
   .header{padding:16px;}
-  .hero__inner h1{font-size:30px;}
 }
 @media (max-width:360px){
   .header__logo{font-size:20px;}
-  .header__phone{font-size:20px;padding:10px;}
+  .header__phone{font-size:18px;padding:10px;}
   .section-title{font-size:26px;}
   .contacts__map{height:280px;}
 }
 @media (min-width:1600px){
-  .header{width:280px;}
+  .header{width:300px;}
   .services,.contacts{max-width:1200px;}
   .hero__inner h1{font-size:50px;}
 }
 @media (min-width:2200px){
-  .header{width:320px;}
+  .header{width:340px;}
   .services,.contacts{max-width:1500px;}
   .hero__inner h1{font-size:58px;}
 }
